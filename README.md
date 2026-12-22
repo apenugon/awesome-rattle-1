@@ -671,6 +671,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle-cn](https://github.com/dappweb/rattle-cn) - Chinese-speaking community.
 - [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
+- [Rewrite Everything](https://rewriteeverything.org) - Open-source coordination board tracking formally verified replacements for core system libraries and applications.
 
 ## Related Lists
 
