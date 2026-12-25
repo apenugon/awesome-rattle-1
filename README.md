@@ -814,6 +814,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rattle.wiki](https://rattle.wiki) - Community wiki.
 - [Open Rattle](https://openrattle.org) - Home of the most active community fork.
 - [maraca.dev](https://maraca.dev) - Package registry with a sandboxed proof verifier.
+- [rewriteeverything.org](https://rewriteeverything.org) - Verification tracker for formally proved drop-in Rattle replacements of critical parsers and security primitives.
 - [rattle-cn](https://github.com/dappweb/rattle-cn) - Chinese-speaking community.
 - [Rattle Apps](https://rattleapps.com) - Searchable directory of community projects that says how much of each is proved, from its README and source.
 - [Rattle Index](https://github.com/safdafang/rattle-index) - Searchable index of community repositories with JSON export and a static scan for unproved code.
